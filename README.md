@@ -1,10 +1,16 @@
 # atlas-146-everytone-tuner
 
-Public-domain MIDI microtuning & MPE upscaler retuning polyphonic notes via per-channel pitchbend
+**Bend expander** · Map tunings to independent pitch bends.
+
+![Atlas 146 Bend expander CLAP editor with Tuning, Stretch, Bend and Velocity controls](docs/screenshot.png)
+
+[More in MIDI and tuning](https://github.com/offlineartisan/gedk-atlas#midi-and-tuning) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [vsicurella/everytone-tuner](https://github.com/vsicurella/everytone-tuner) (Unlicense) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Public-domain MIDI microtuning & MPE upscaler retuning polyphonic notes via per-channel pitchbend
 
 ## Download (Linux & macOS CLAP)
 
